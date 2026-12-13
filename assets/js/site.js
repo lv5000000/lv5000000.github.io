@@ -152,6 +152,7 @@
       let anim = null;
 
       summary.addEventListener("click", (e) => {
+        if (e.target.closest("a")) return; // a link in the row: just follow it
         if (reduceMotion.matches || !details.animate) return;
         e.preventDefault();
         if (anim) anim.cancel();
