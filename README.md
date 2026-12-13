@@ -29,6 +29,6 @@ assets/
 robots.txt, sitemap.xml    Guidance for search engines
 ```
 
-The layout is inspired by [Anton Kühr's portfolio](https://antonkuehr.github.io/akrobotics/) and written from scratch.
+The layout is inspired by [Anton Kühr's portfolio](https://antonkuehr.github.io/akrobotics/).
 
 Project media and documents retain their original ownership. Organisation names and logos identify the relevant institutions and technologies.
