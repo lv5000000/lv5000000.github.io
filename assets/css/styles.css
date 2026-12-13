@@ -1670,6 +1670,14 @@ a.open-link {
     --header-h: 66px;
   }
 
+  /* Phones: a filled button, so it stands out from the page colour. */
+  .menu-button {
+    padding: 8px 14px;
+    border-radius: var(--radius-sm);
+    background: var(--accent);
+    color: var(--bg);
+  }
+
   .section {
     padding: 44px 0;
   }
@@ -1765,6 +1773,12 @@ a.open-link {
 
   .figure-media--tall {
     height: 440px;
+  }
+
+  /* hero_bare on phones: the whole picture, not cut off (double class: also wins from the 580px rules below). */
+  .case-figure--hero .figure-media.figure-media--bare {
+    height: auto;
+    padding: 0;
   }
 }
 
