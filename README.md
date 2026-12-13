@@ -29,16 +29,6 @@ assets/
 robots.txt, sitemap.xml    Guidance for search engines
 ```
 
-## Local preview
-
-With Python 3 installed, run from the repository root:
-
-```sh
-python -m http.server 8000 --bind 127.0.0.1
-```
-
-Open [localhost:8000](http://127.0.0.1:8000/). The preview uses the same static files as the published site.
-
 The layout is inspired by [Anton Kühr's portfolio](https://antonkuehr.github.io/akrobotics/) and written from scratch.
 
 Project media and documents retain their original ownership. Organisation names and logos identify the relevant institutions and technologies.
