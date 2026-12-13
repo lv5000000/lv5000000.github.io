@@ -2,19 +2,19 @@
 
 Personal portfolio with education, skills and seven project pages: a teleoperated tendon-driven robotic hand (BSc thesis), a Cartesian screwdriving machine, an automated table-setting system in VR, an autonomous delivery robot, a crate stacker, an Alt-Tab door sensor, and the robots and games where it all started.
 
-[Visit the portfolio](https://lv5000000.github.io/)
+[Visit the portfolio](https://lv5000000.github.io/lvrobotics/)
 
 ## Projects
 
 | Project | Type | Built with |
 |---|---|---|
-| [Teleoperating a Tendon-Driven Robotic Hand](https://lv5000000.github.io/robotic-orca-hand.html) | BSc thesis | Python, OpenCV, MediaPipe, Intel RealSense |
-| [Cartesian Robotic Screwdriving Machine](https://lv5000000.github.io/screwdriving-machine.html) | BSc project | SolidWorks, FEM, 3D printing, stepper motors |
-| [Automated Table Setting in VR](https://lv5000000.github.io/vr-table-setting.html) | Personal project | SolidWorks, Unity, C# |
-| [Dumperbot, an Autonomous Delivery Robot](https://lv5000000.github.io/dumperbot.html) | BSc project | Arduino Mega, SolidWorks, 3D printing |
-| [Crate Stacker](https://lv5000000.github.io/crate-stacker.html) | BSc project | SolidWorks, FEA, workshop manufacturing |
-| [Alt-Tab Device](https://lv5000000.github.io/alt-tab-device.html) | Personal project | Arduino Nano, C++, Java, SolidWorks |
-| [Where It Started](https://lv5000000.github.io/early-projects.html) | Early projects | Arduino, Raspberry Pi, Unity, C# |
+| [Teleoperating a Tendon-Driven Robotic Hand](https://lv5000000.github.io/lvrobotics/robotic-orca-hand.html) | BSc thesis | Python, OpenCV, MediaPipe, Intel RealSense |
+| [Cartesian Robotic Screwdriving Machine](https://lv5000000.github.io/lvrobotics/screwdriving-machine.html) | BSc project | SolidWorks, FEM, 3D printing, stepper motors |
+| [Automated Table Setting in VR](https://lv5000000.github.io/lvrobotics/vr-table-setting.html) | Personal project | SolidWorks, Unity, C# |
+| [Dumperbot, an Autonomous Delivery Robot](https://lv5000000.github.io/lvrobotics/dumperbot.html) | BSc project | Arduino Mega, SolidWorks, 3D printing |
+| [Crate Stacker](https://lv5000000.github.io/lvrobotics/crate-stacker.html) | BSc project | SolidWorks, FEA, workshop manufacturing |
+| [Alt-Tab Device](https://lv5000000.github.io/lvrobotics/alt-tab-device.html) | Personal project | Arduino Nano, C++, Java, SolidWorks |
+| [Where It Started](https://lv5000000.github.io/lvrobotics/early-projects.html) | Early projects | Arduino, Raspberry Pi, Unity, C# |
 
 ## Repository layout
 
