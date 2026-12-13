@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Teleoperating a Tendon-Driven Robotic Hand — Louis Verbeke</title>
+    <meta name="description" content="Comparative study Camera&amp;Glove. We built a 17-DoF ORCA robotic hand and analysed both ways of teleoperating it.">
+    <meta name="author" content="Louis Verbeke">
+    <meta name="theme-color" content="#08141f">
+    <link rel="canonical" href="https://lv5000000.github.io/robotic-orca-hand.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Teleoperating a Tendon-Driven Robotic Hand — Louis Verbeke">
+    <meta property="og:description" content="Comparative study Camera&amp;Glove. We built a 17-DoF ORCA robotic hand and analysed both ways of teleoperating it.">
+    <meta property="og:url" content="https://lv5000000.github.io/robotic-orca-hand.html">
+<meta property="og:image" content="https://lv5000000.github.io/assets/projects/robotic-orca-hand/test-setup.jpg">    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="assets/img/favicon.svg?v=dcb0678b0d" type="image/svg+xml">
+    <link rel="icon" href="assets/img/favicon-32.png?v=a0deeafb12" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=16a9787435">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&display=swap">
+    <link rel="stylesheet" href="assets/css/styles.css?v=efa97914bb">
+    <script src="assets/js/site.js?v=aceab1cc8d" defer></script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Teleoperating a Tendon-Driven Robotic Hand", "description": "Comparative study Camera&Glove. We built a 17-DoF ORCA robotic hand and analysed both ways of teleoperating it.", "author": {"@type": "Person", "name": "Louis Verbeke"}, "url": "https://lv5000000.github.io/robotic-orca-hand.html"}</script>
+  </head>
+  <body class="project-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="wordmark" href="index.html" data-wordmark>
+      <span class="wordmark-text">Louis Verbeke</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-label-open">Menu <span aria-hidden="true">＋</span></span>
+      <span class="menu-label-close">Close <span aria-hidden="true">−</span></span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul class="nav-list project-nav">
+        <li>
+          <a class="project-nav-back" href="index.html#portfolio-robotic-orca-hand"><svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M13.5 8h-11m4-4-4 4 4 4"/></svg> Overview</a>
+        </li>
+        <li>
+          <details class="project-menu">
+            <summary>Projects <span class="chevron"></span></summary>
+            <ul class="project-menu-list">
+              <li><a href="robotic-orca-hand.html" aria-current="page">Teleoperating a Tendon-Driven Robotic Hand</a></li>
+              <li><a href="screwdriving-machine.html">Cartesian Robotic Screwdriving Machine</a></li>
+              <li><a href="vr-table-setting.html">Automated Table Setting in VR</a></li>
+              <li><a href="dumperbot.html">Dumperbot, an Autonomous Delivery Robot</a></li>
+              <li><a href="crate-stacker.html">Crate Stacker</a></li>
+              <li><a href="alt-tab-device.html">Alt-Tab Device</a></li>
+              <li><a href="early-projects.html">Where It Started</a></li>
+              <li class="project-menu-overview"><a href="index.html#portfolio-robotic-orca-hand">Back to overview</a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <a class="project-nav-next" href="screwdriving-machine.html">Next <svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4"/></svg></a>
+        </li>
+        <li class="project-nav-contact"><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>    <main id="main">
+<article class="case-study">
+  <header class="project-hero">
+    <div class="container project-container">
+      <p class="eyebrow"><a href="index.html#portfolio-robotic-orca-hand">Portfolio</a> / BSc thesis</p>
+      <h1>Teleoperating a Tendon-Driven Robotic Hand</h1>
+<p class="project-lead">Bachelor end project at TU Delft: a comparative study of glove-based and camera-based teleoperation of a tendon-driven robotic hand.</p>
+      <dl class="project-facts">
+        <div><dt>Project period</dt><dd>02/2026 – 06/2026 <span class="date-duration"><svg class="duration-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 14A6 6 0 1 0 8 2a6 6 0 0 0 0 12Zm0-9v3.2l2.2 1.6"/></svg>5 mos</span></dd></div>
+<div><dt>Context</dt><dd>Bachelor end project (BEP), BSc Mechanical Engineering, TU Delft</dd></div><div><dt>Status</dt><dd>Completed, graded 90%</dd></div><div><dt>My contribution</dt><dd>Team of four. Assembled and modified the ORCA v1 hand, wrote the glove- and camera-based teleoperation software and ran the joint-angle experiments.</dd></div><div><dt>Tools</dt><dd>Python · OpenCV · MediaPipe · Intel RealSense · IMU glove · 3D printing</dd></div>        <div>
+          <dt>In collaboration with</dt>
+          <dd class="project-collaborators">
+Luuk van der Wiel, Martijn Boonen, Baptiste Gallé          </dd>
+        </div>
+        <div>
+          <dt>Links</dt>
+          <dd class="document-links">
+            <a class="text-link" href="assets/projects/robotic-orca-hand/paper.pdf" target="_blank" rel="noopener">Read the paper <span class="link-tail">(PDF)<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a>
+          </dd>
+        </div>
+      </dl>
+
+      <div class="project-overview">
+<p class="project-result"><strong>The camera was more accurate, the glove more precise.</strong> Camera tracking cut the abduction (sideways finger movement) error from 17.3% to 6.2% and the  <a href="assets/projects/robotic-orca-hand/human-hand-joints.png" rel="noopener" target="_blank">proximal interphalangeal</a> error from 20.2% to 12.6% of the joint range,  while the glove repeated the same pose within about 8° versus 19°.</p>        <div class="case-media-grid"><figure class="case-video"><div class="media-embed"><video controls playsinline preload="none" poster="assets/projects/robotic-orca-hand/camera-teleoperation.jpg?v=a9014e032a"><source src="assets/projects/robotic-orca-hand/camera-teleoperation.mp4?v=b381933ea6" type="video/mp4">Your browser can't play this video.</video></div><figcaption>Camera-based teleoperation with the depth camera.</figcaption></figure><figure class="case-video"><div class="media-embed"><video controls playsinline preload="none" poster="assets/projects/robotic-orca-hand/glove-teleoperation.jpg?v=f8ca128978"><source src="assets/projects/robotic-orca-hand/glove-teleoperation.mp4?v=c81aa34595" type="video/mp4">Your browser can't play this video.</video></div><figcaption>Glove-based teleoperation.</figcaption></figure></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="project-body">
+    <div class="container project-container">
+      <section class="case-section" id="context"><h2>Context</h2>
+<p>Teleoperation, a human moving a robot hand by moving their own hand, is one of the
+most practical ways to control a dexterous robotic hand. It is also how many
+companies collect training data for humanoid robots. The two common low-cost
+setups are a <strong>sensor glove</strong> on the operator&rsquo;s hand and a <strong>camera</strong> that
+estimates the hand pose with a computer-vision model. Both are used widely, but
+there is little research on how accurately each one captures the joint angles.</p>
+<p>We set out to measure exactly that, on a real robot hand, with one consistent
+test method for both approaches.</p>
+</section>
+<section class="case-section" id="the-hand"><h2>The hand</h2>
+<p>We built the <strong>ORCA v1</strong>, an open-source, mostly 3D-printed, tendon-driven hand
+originally designed in Zürich. It has <strong>17 degrees of freedom</strong>, actuated by servos in
+the forearm that pull on tendons running through the fingers. That keeps the
+fingers light and compact while keeping most of the dexterity of a human hand.</p>
+<p>At the time, the guidelines were not yet available and parts were missing, so assembling 
+the hand was a project of its own. We made small design changes to make it easier to 
+assemble and documented the build for future students.</p>
+<div class="case-media-grid"><figure class="case-figure"><a class="figure-media figure-media--cover" style="height: auto; aspect-ratio: 1152/1248" href="assets/projects/robotic-orca-hand/hand-trimmed.jpg?v=6077180316" target="_blank" rel="noopener"><img src="assets/projects/robotic-orca-hand/hand-trimmed.jpg?v=6077180316" alt="Our assembled hand: the tendons leave the palm towards the servos in the forearm." width="1152" height="1248" loading="lazy" decoding="async"></a><figcaption>Our assembled hand: the tendons leave the palm towards the servos in the forearm. <a class="figure-full" href="assets/projects/robotic-orca-hand/hand-trimmed.jpg?v=6077180316" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure><figure class="case-figure case-figure--bare"><div class="figure-media figure-media--whole figure-media--bare"><img src="assets/projects/robotic-orca-hand/hand-model.png?v=adb41221e0" alt="The ORCA v1 design" width="619" height="1248" loading="lazy" decoding="async"></div></figure></div>
+
+</section>
+<section class="case-section" id="two-ways-to-teleoperate"><h2>Two ways to teleoperate</h2>
+<figure class="case-workflow"><ol class="control-states"><li><span class="control-step">01</span><h3>Capture</h3><p>Read the operator&rsquo;s hand: IMU orientations from the glove, or 21 MediaPipe landmarks plus depth from the camera.</p></li><li><span class="control-step">02</span><h3>Compute joint angles</h3><p>Turn quaternions or 3D landmark positions into angles for every finger joint.</p></li><li><span class="control-step">03</span><h3>Filter</h3><p>Dead zones and a smoothing filter remove jitter without adding noticeable delay.</p></li><li><span class="control-step">04</span><h3>Drive the hand</h3><p>Map the angles onto the 17 servo positions of the ORCA hand.</p></li></ol></figure>
+
+<p><strong>Glove-based.</strong> A lightweight glove with inertial measurement units (IMUs)
+streams finger orientations as quaternions at 400 Hz. Our script selects the
+relevant finger segments, normalises the rotations relative to each other, and
+converts them into motor commands.</p>
+<p><strong>Camera-based.</strong> MediaPipe estimates 21 hand landmarks from an RGB image. On
+its own that is 2D and not reliable enough, so we added an <strong>Intel RealSense
+depth camera</strong> to turn the landmarks into 3D points. Depth is only used where it
+helps, mainly for the thumb, which is hard to read from 2D points. A custom
+algorithm links the landmarks into bones, computes the joint angles, and
+corrects the poses where MediaPipe makes consistent mistakes.</p>
+<p>Most of my time was spent building and optimising the camera-based teleoperation.</p>
+<div class="case-media-grid"><figure class="case-video case-video--portrait"><div class="media-embed media-embed--portrait"><video controls playsinline preload="none" poster="assets/projects/robotic-orca-hand/hand-tracking-mediapipe.jpg?v=3368bb7884"><source src="assets/projects/robotic-orca-hand/hand-tracking-mediapipe.mp4?v=4475e6f315" type="video/mp4">Your browser can't play this video.</video></div><figcaption>Hand tracking with MediaPipe.</figcaption></figure><figure class="case-video case-video--portrait"><div class="media-embed media-embed--portrait"><video controls playsinline preload="none" poster="assets/projects/robotic-orca-hand/glove-tracking-python.jpg?v=947147c56d"><source src="assets/projects/robotic-orca-hand/glove-tracking-python.mp4?v=bd88a0095a" type="video/mp4">Your browser can't play this video.</video></div><figcaption>The glove&rsquo;s tracking software, with the data streamed into Python.</figcaption></figure></div>
+
+</section>
+<section class="case-section" id="test-method"><h2>Test method</h2>
+<p>Two cameras filmed the side view of the human hand and of the robot hand at the
+same time while the operator held set positions. For each frame we drew the
+finger segments and measured the joint angle on both hands. The difference
+between the two is the teleoperation error. We tested the <strong>ABD</strong>
+(abduction), <a class="open-link" href="assets/projects/robotic-orca-hand/human-hand-joints.png" target="_blank" rel="noopener"><span class="link-tail">MCP<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a>
+and <a class="open-link" href="assets/projects/robotic-orca-hand/human-hand-joints.png" target="_blank" rel="noopener"><span class="link-tail">PIP<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a> joints of the index finger.</p>
+<ul>
+<li><strong>Accuracy:</strong> how close the robot&rsquo;s joint angle is to the human&rsquo;s, on average.</li>
+<li><strong>Precision:</strong> how much the robot&rsquo;s angle varies when the human gives the same input.</li>
+</ul>
+<div class="case-media-grid case-media-grid--sized" style="--grid-cols: minmax(0, 1.8679fr) minmax(0, 0.7316fr)"><figure class="case-figure"><a class="figure-media figure-media--cover" style="height: auto; aspect-ratio: 919/492" href="assets/projects/robotic-orca-hand/angle-definition.jpg?v=7563d8bf58" target="_blank" rel="noopener"><img src="assets/projects/robotic-orca-hand/angle-definition.jpg?v=7563d8bf58" alt="How the MCP angles are defined." width="919" height="492" loading="lazy" decoding="async"></a><figcaption>How the MCP angles are defined. <a class="figure-full" href="assets/projects/robotic-orca-hand/angle-definition.jpg?v=7563d8bf58" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure><figure class="case-figure"><a class="figure-media figure-media--cover" style="height: auto; aspect-ratio: 466/637" href="assets/projects/robotic-orca-hand/angle-detection.jpg?v=3a62e4f4b6" target="_blank" rel="noopener"><img src="assets/projects/robotic-orca-hand/angle-detection.jpg?v=3a62e4f4b6" alt="A program I wrote measured the joint angle in hundreds of these frames and exported the results to Excel." width="466" height="637" loading="lazy" decoding="async"></a><figcaption>A program I wrote measured the joint angle in hundreds of these frames and exported the results to Excel. <a class="figure-full" href="assets/projects/robotic-orca-hand/angle-detection.jpg?v=3a62e4f4b6" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure></div>
+
+</section>
+<section class="case-section" id="results"><h2>Results</h2>
+<div class="results-table-wrap"><table class="results-table">
+<thead>
+<tr>
+<th>Joint</th>
+<th>Glove error (% of range)</th>
+<th>Camera error (% of range)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ABD</td>
+<td>17.3%</td>
+<td><strong>6.2%</strong></td>
+</tr>
+<tr>
+<td><a class="open-link" href="assets/projects/robotic-orca-hand/human-hand-joints.png" target="_blank" rel="noopener"><span class="link-tail">MCP<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></td>
+<td>10.3%</td>
+<td>10.0%</td>
+</tr>
+<tr>
+<td><a class="open-link" href="assets/projects/robotic-orca-hand/human-hand-joints.png" target="_blank" rel="noopener"><span class="link-tail">PIP<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></td>
+<td>20.2%</td>
+<td><strong>12.6%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The <strong>camera</strong> setup was more accurate, especially for the ABD and PIP joints.
+The <strong>glove</strong> was more precise: given the same input, its output varied by
+about <strong>8.1°</strong>, against <strong>18.9°</strong> for the camera. The glove&rsquo;s error was mostly
+systematic (consistently over-bending), which can be calibrated away, while
+the camera&rsquo;s error was mostly random: landmark noise, lighting, unstable depth
+and fingers hiding each other.</p>
+<figure class="case-figure"><a class="figure-media figure-media--diagram figure-media--cover" style="height: auto; aspect-ratio: 1570/963" href="assets/projects/robotic-orca-hand/error-comparison.png?v=ec97e868d3" target="_blank" rel="noopener"><img src="assets/projects/robotic-orca-hand/error-comparison.png?v=ec97e868d3" alt="Average joint-angle error as a percentage of the joint&#39;s range, glove versus camera." width="1570" height="963" loading="lazy" decoding="async"></a><figcaption>Average joint-angle error as a percentage of the joint&rsquo;s range, glove versus camera. <a class="figure-full" href="assets/projects/robotic-orca-hand/error-comparison.png?v=ec97e868d3" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure>
+
+<div class="case-media-grid case-media-grid--sized" style="--grid-cols: minmax(0, 1.0948fr) minmax(0, 1.0806fr)"><figure class="case-figure"><a class="figure-media figure-media--diagram figure-media--cover" style="height: auto; aspect-ratio: 693/633" href="assets/projects/robotic-orca-hand/camera-human-vs-robot.png?v=0961e5b5cb" target="_blank" rel="noopener"><img src="assets/projects/robotic-orca-hand/camera-human-vs-robot.png?v=0961e5b5cb" alt="Camera: robot joint angle against the human joint angle. The diagonal is one-to-one tracking." width="693" height="633" loading="lazy" decoding="async"></a><figcaption>Camera: robot joint angle against the human joint angle. The diagonal is one-to-one tracking. <a class="figure-full" href="assets/projects/robotic-orca-hand/camera-human-vs-robot.png?v=0961e5b5cb" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure><figure class="case-figure"><a class="figure-media figure-media--diagram figure-media--cover" style="height: auto; aspect-ratio: 684/633" href="assets/projects/robotic-orca-hand/glove-human-vs-robot.png?v=02b13ed169" target="_blank" rel="noopener"><img src="assets/projects/robotic-orca-hand/glove-human-vs-robot.png?v=02b13ed169" alt="Glove:  robot joint angle against the human joint angle." width="684" height="633" loading="lazy" decoding="async"></a><figcaption>Glove:  robot joint angle against the human joint angle. <a class="figure-full" href="assets/projects/robotic-orca-hand/glove-human-vs-robot.png?v=02b13ed169" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure></div>
+
+<details class="technical-notes"><summary><span>Limitations and next steps</span><span class="disclosure-control"><span class="disclosure-show">Show details</span><span class="disclosure-hide">Hide details</span><span class="chevron"></span></span></summary><div class="technical-content"><ul>
+<li>We could make the system more accurate by tuning out the systematic error,
+  for example by correcting each joint per angle range where the error is
+  systematic. Then the more precise method looks more attractive, since there
+  is little we can do about precision.</li>
+<li>No mapping can be perfect because of the <strong>embodiment gap</strong>: the robot hand
+  isn&rsquo;t scaled exactly like a human hand, and its joints sit in slightly
+  different places. Ultimately you would want the contact points to be mapped perfectly, not necessarily the joint angles.</li>
+</ul></div></details>
+<figure class="case-video case-figure--wide"><div class="media-embed"><video controls playsinline preload="none" poster="assets/projects/robotic-orca-hand/teleoperation-demo.jpg?v=f3071ea544"><source src="assets/projects/robotic-orca-hand/teleoperation-demo.mp4?v=67d9733a2f" type="video/mp4">Your browser can't play this video.</video></div><figcaption>Teleoperation demo during the development, when the abduction offset wasn&rsquo;t calibrated yet.</figcaption></figure>
+
+<p>Most of the project went into building, writing and above all optimizing
+the teleoperation scripts. Getting the whole setup
+to work and fine-tuning the controls took most of our time.</p></section>
+    </div>
+  </div>
+
+  <nav class="container project-container project-pagination" aria-label="Project pagination">
+    <a class="pagination-prev" href="index.html#portfolio"><span class="pagination-label"><svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M13.5 8h-11m4-4-4 4 4 4"/></svg> Back to</span><span class="pagination-title">Portfolio overview</span></a>
+    <a class="pagination-next" href="screwdriving-machine.html"><span class="pagination-label">Next project <svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4"/></svg></span><span class="pagination-title">Cartesian Robotic Screwdriving Machine</span></a>
+  </nav>
+</article>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Louis Verbeke</p>
+      </div>
+    </footer>
+  </body>
+</html>

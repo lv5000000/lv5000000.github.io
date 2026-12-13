@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dumperbot, an Autonomous Delivery Robot — Louis Verbeke</title>
+    <meta name="description" content="A hexagonal robot that finds open space with six sonars, stops in front of an obstacle  and drops its package when it reads the right RFID card.">
+    <meta name="author" content="Louis Verbeke">
+    <meta name="theme-color" content="#08141f">
+    <link rel="canonical" href="https://lv5000000.github.io/dumperbot.html">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Dumperbot, an Autonomous Delivery Robot — Louis Verbeke">
+    <meta property="og:description" content="A hexagonal robot that finds open space with six sonars, stops in front of an obstacle  and drops its package when it reads the right RFID card.">
+    <meta property="og:url" content="https://lv5000000.github.io/dumperbot.html">
+<meta property="og:image" content="https://lv5000000.github.io/assets/projects/dumperbot/dumperbot.jpg">    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="assets/img/favicon.svg?v=dcb0678b0d" type="image/svg+xml">
+    <link rel="icon" href="assets/img/favicon-32.png?v=a0deeafb12" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=16a9787435">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500&display=swap">
+    <link rel="stylesheet" href="assets/css/styles.css?v=efa97914bb">
+    <script src="assets/js/site.js?v=aceab1cc8d" defer></script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Dumperbot, an Autonomous Delivery Robot", "description": "A hexagonal robot that finds open space with six sonars, stops in front of an obstacle  and drops its package when it reads the right RFID card.", "author": {"@type": "Person", "name": "Louis Verbeke"}, "url": "https://lv5000000.github.io/dumperbot.html"}</script>
+  </head>
+  <body class="project-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="wordmark" href="index.html" data-wordmark>
+      <span class="wordmark-text">Louis Verbeke</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-label-open">Menu <span aria-hidden="true">＋</span></span>
+      <span class="menu-label-close">Close <span aria-hidden="true">−</span></span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul class="nav-list project-nav">
+        <li>
+          <a class="project-nav-back" href="vr-table-setting.html"><svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M13.5 8h-11m4-4-4 4 4 4"/></svg> Back</a>
+        </li>
+        <li>
+          <details class="project-menu">
+            <summary>Projects <span class="chevron"></span></summary>
+            <ul class="project-menu-list">
+              <li><a href="robotic-orca-hand.html">Teleoperating a Tendon-Driven Robotic Hand</a></li>
+              <li><a href="screwdriving-machine.html">Cartesian Robotic Screwdriving Machine</a></li>
+              <li><a href="vr-table-setting.html">Automated Table Setting in VR</a></li>
+              <li><a href="dumperbot.html" aria-current="page">Dumperbot, an Autonomous Delivery Robot</a></li>
+              <li><a href="crate-stacker.html">Crate Stacker</a></li>
+              <li><a href="alt-tab-device.html">Alt-Tab Device</a></li>
+              <li><a href="early-projects.html">Where It Started</a></li>
+              <li class="project-menu-overview"><a href="index.html#portfolio-dumperbot">Back to overview</a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <a class="project-nav-next" href="crate-stacker.html">Next <svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4"/></svg></a>
+        </li>
+        <li class="project-nav-contact"><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>    <main id="main">
+<article class="case-study">
+  <header class="project-hero">
+    <div class="container project-container">
+      <p class="eyebrow"><a href="index.html#portfolio-dumperbot">Portfolio</a> / BSc project</p>
+      <h1>Dumperbot, an Autonomous Delivery Robot</h1>
+<p class="project-lead">An interactive delivery robot designed, wired, programmed and built from scratch in one quarter, for the robotics project of the TU Delft Mechanical Engineering bachelor.</p>
+      <dl class="project-facts">
+        <div><dt>Project period</dt><dd>02/2025 – 04/2025 <span class="date-duration"><svg class="duration-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 14A6 6 0 1 0 8 2a6 6 0 0 0 0 12Zm0-9v3.2l2.2 1.6"/></svg>3 mos</span></dd></div>
+<div><dt>Context</dt><dd>Robotics project, BSc Mechanical Engineering, TU Delft</dd></div><div><dt>Status</dt><dd>Completed</dd></div><div><dt>My contribution</dt><dd>Solo project. Mechanical design in SolidWorks, electrical schematic and power budget, Arduino code, assembly and testing.</dd></div><div><dt>Tools</dt><dd>Arduino Mega · SolidWorks · 3D printing · ultrasonic sensors · RFID</dd></div>      </dl>
+
+      <div class="project-overview">
+<p class="project-result"><strong>Fully autonomous delivery loop:</strong> the robot drives itself, keeps clear of walls, waits for an authorised RFID card, then dumps the package and turns away for the next run.</p>        <figure class="case-figure case-figure--hero">
+          <div class="figure-media figure-media--whole figure-media--bare"><img src="assets/projects/dumperbot/dumperbot.png?v=7475f38381" alt="Dumperbot, an Autonomous Delivery Robot" width="1457" height="1600" loading="lazy" decoding="async"></div>
+        </figure>
+      </div>
+    </div>
+  </header>
+
+  <div class="project-body">
+    <div class="container project-container">
+      <section class="case-section" id="the-assignment"><h2>The assignment</h2>
+<p>Design a robot that can <strong>carry an object and deliver it on a signal</strong> inside a
+defined area. The requirements:</p>
+<ul>
+<li>drive and steer on its own;</li>
+<li>avoid walls of 9 cm high;</li>
+<li>receive a signal from the user that the package should be delivered;</li>
+<li>stop driving and perform the delivery motion when that signal arrives;</li>
+<li>start driving again after a successful delivery.</li>
+</ul>
+</section>
+<section class="case-section" id="design"><h2>Design</h2>
+<p>I chose a <strong>hexagonal body</strong> with an ultrasonic sensor on each of the six
+faces, so the robot can see in every direction without turning. Two DC motors
+drive the wheels, and two servos move a dumping arm that tips the package out.
+An <strong>RFID reader</strong> on top is the delivery trigger: only the authorised card
+releases the package.</p>
+<p>Everything was modelled in SolidWorks first.</p>
+<div class="case-media-grid case-media-grid--sized" style="--grid-cols: minmax(0, 1.1395fr) minmax(0, 1.2006fr)"><figure class="case-figure"><a class="figure-media figure-media--cover" style="height: auto; aspect-ratio: 727/638" href="assets/projects/dumperbot/cad-assembly.jpg?v=746f2b2f7f" target="_blank" rel="noopener"><img src="assets/projects/dumperbot/cad-assembly.jpg?v=746f2b2f7f" alt="Full SolidWorks assembly with the dumping arm." width="727" height="638" loading="lazy" decoding="async"></a><figcaption>Full SolidWorks assembly with the dumping arm. <a class="figure-full" href="assets/projects/dumperbot/cad-assembly.jpg?v=746f2b2f7f" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure><figure class="case-figure"><a class="figure-media figure-media--cover" style="height: auto; aspect-ratio: 832/693" href="assets/projects/dumperbot/cad-electronics.jpg?v=bf6ac1be0a" target="_blank" rel="noopener"><img src="assets/projects/dumperbot/cad-electronics.jpg?v=bf6ac1be0a" alt="Inside: the Arduino Mega and motor driver." width="832" height="693" loading="lazy" decoding="async"></a><figcaption>Inside: the Arduino Mega and motor driver. <a class="figure-full" href="assets/projects/dumperbot/cad-electronics.jpg?v=bf6ac1be0a" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure></div>
+
+<div class="case-media-grid case-media-grid--sized" style="--grid-cols: minmax(0, 1.3947fr) minmax(0, 0.9706fr)"><figure class="case-figure"><a class="figure-media figure-media--cover" style="height: auto; aspect-ratio: 795/570" href="assets/projects/dumperbot/cad-battery.jpg?v=a875af31e4" target="_blank" rel="noopener"><img src="assets/projects/dumperbot/cad-battery.jpg?v=a875af31e4" alt="Bottom level: battery pack and drive wheels." width="795" height="570" loading="lazy" decoding="async"></a><figcaption>Bottom level: battery pack and drive wheels. <a class="figure-full" href="assets/projects/dumperbot/cad-battery.jpg?v=a875af31e4" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure><figure class="case-figure"><a class="figure-media figure-media--cover" style="height: auto; aspect-ratio: 1747/1800" href="assets/projects/dumperbot/dumperbot-unloading.jpg?v=44f3735969" target="_blank" rel="noopener"><img src="assets/projects/dumperbot/dumperbot-unloading.jpg?v=44f3735969" alt="The Dumperbot still in assembly phase." width="1747" height="1800" loading="lazy" decoding="async"></a><figcaption>The Dumperbot still in assembly phase. <a class="figure-full" href="assets/projects/dumperbot/dumperbot-unloading.jpg?v=44f3735969" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure></div>
+
+</section>
+<section class="case-section" id="electronics"><h2>Electronics</h2>
+<div class="case-media-grid case-media-grid--sized" style="--grid-cols: minmax(0, 1.1734fr) minmax(0, 1.7408fr)"><figure class="case-figure"><a class="figure-media figure-media--cover" style="height: auto; aspect-ratio: 927/790" href="assets/projects/dumperbot/sonar-layout.jpg?v=22b17eac6a" target="_blank" rel="noopener"><img src="assets/projects/dumperbot/sonar-layout.jpg?v=22b17eac6a" alt="Sketch of the six sonars  around the hexagon." width="927" height="790" loading="lazy" decoding="async"></a><figcaption>Sketch of the six sonars (A–F) around the hexagon. <a class="figure-full" href="assets/projects/dumperbot/sonar-layout.jpg?v=22b17eac6a" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure><figure class="case-figure"><a class="figure-media figure-media--cover" style="height: auto; aspect-ratio: 1800/1034" href="assets/projects/dumperbot/wiring-diagram.jpg?v=abdf0da59b" target="_blank" rel="noopener"><img src="assets/projects/dumperbot/wiring-diagram.jpg?v=abdf0da59b" alt="Hand-drawn wiring: Arduino Mega, L9110 motor driver, buck converter and 6 AA cells." width="1800" height="1034" loading="lazy" decoding="async"></a><figcaption>Hand-drawn wiring: Arduino Mega, L9110 motor driver, buck converter and 6 AA cells. <a class="figure-full" href="assets/projects/dumperbot/wiring-diagram.jpg?v=abdf0da59b" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure></div>
+
+<ul>
+<li><strong>Controller:</strong> Arduino Mega 2560, chosen for its many I/O pins (6 sonars,
+  2 motors, 2 servos and an SPI RFID reader).</li>
+<li><strong>Sensors:</strong> 6 HC-SR04 ultrasonic sensors and an MFRC522 RFID reader.</li>
+<li><strong>Actuators:</strong> 2 DC gear motors via an L9110 driver, 2 servos for the arm.</li>
+<li><strong>Power:</strong> 6 AA batteries (9 V), with a buck converter down to 5 V for the
+  logic and servos. I calculated the current draw of every component to size
+  the power supply.</li>
+</ul>
+<div class="case-media-grid case-media-grid--sized" style="--grid-cols: minmax(0, 1.0824fr) minmax(0, 1.2675fr)"><figure class="case-figure"><a class="figure-media figure-media--cover" style="height: auto; aspect-ratio: 1800/1663" href="assets/projects/dumperbot/electronics.jpg?v=ad08a4112d" target="_blank" rel="noopener"><img src="assets/projects/dumperbot/electronics.jpg?v=ad08a4112d" alt="All the wiring packed inside the printed body." width="1800" height="1663" loading="lazy" decoding="async"></a><figcaption>All the wiring packed inside the printed body. <a class="figure-full" href="assets/projects/dumperbot/electronics.jpg?v=ad08a4112d" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure><figure class="case-figure"><a class="figure-media figure-media--cover" style="height: auto; aspect-ratio: 1123/886" href="assets/projects/dumperbot/battery-pack.jpg?v=fe87e35c00" target="_blank" rel="noopener"><img src="assets/projects/dumperbot/battery-pack.jpg?v=fe87e35c00" alt="The battery pack in the bottom level." width="1123" height="886" loading="lazy" decoding="async"></a><figcaption>The battery pack in the bottom level. <a class="figure-full" href="assets/projects/dumperbot/battery-pack.jpg?v=fe87e35c00" target="_blank" rel="noopener">Full <span class="link-tail">size<svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4" transform="rotate(-45 8 8)"/></svg></span></a></figcaption></figure></div>
+
+</section>
+<section class="case-section" id="demo"><h2>Demo</h2>
+<p>The speed is a simple proportional controller: <code>v = gain × (distance − 20 cm)</code>.
+The robot slows down smoothly as it approaches the wall and reverses if it
+overshoots.</p>
+<figure class="case-video case-figure--wide"><div class="media-embed"><video controls playsinline preload="none" poster="assets/projects/dumperbot/dumperbot-driving.jpg?v=c4c57a35c7"><source src="assets/projects/dumperbot/dumperbot-driving.mp4?v=e562bed087" type="video/mp4">Your browser can't play this video.</video></div><figcaption>The Dumperbot driving autonomously test, without the RFID reader yet.</figcaption></figure>
+
+</section>
+<section class="case-section" id="lessons-learned"><h2>Lessons learned</h2>
+<ul>
+<li><strong>Battery access.</strong> The batteries ended up deep inside the body and were hard
+  to replace. Next time, pay more attention to serviceability.</li>
+</ul></section>
+    </div>
+  </div>
+
+  <nav class="container project-container project-pagination" aria-label="Project pagination">
+    <a class="pagination-prev" href="vr-table-setting.html"><span class="pagination-label"><svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M13.5 8h-11m4-4-4 4 4 4"/></svg> Previous project</span><span class="pagination-title">Automated Table Setting in VR</span></a>
+    <a class="pagination-next" href="crate-stacker.html"><span class="pagination-label">Next project <svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h11m-4-4 4 4-4 4"/></svg></span><span class="pagination-title">Crate Stacker</span></a>
+  </nav>
+</article>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Louis Verbeke</p>
+      </div>
+    </footer>
+  </body>
+</html>
