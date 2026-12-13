@@ -4,8 +4,6 @@ Personal portfolio with education, skills and seven project pages: a teleoperate
 
 [Visit the portfolio](https://lv5000000.github.io/)
 
-The website uses plain HTML, CSS and JavaScript. GitHub Pages serves it directly from `main`; there is no build step or application framework.
-
 ## Projects
 
 | Project | Type | Built with |
