@@ -1670,14 +1670,6 @@ a.open-link {
     --header-h: 66px;
   }
 
-  /* Phones: a filled button, so it stands out from the page colour. */
-  .menu-button {
-    padding: 8px 14px;
-    border-radius: var(--radius-sm);
-    background: var(--accent);
-    color: var(--bg);
-  }
-
   /* Phones: the opened menu has its own, lighter blue, so it stands out from the page behind it. */
   .site-header.nav-mobile .site-nav {
     border-bottom-color: var(--accent);
