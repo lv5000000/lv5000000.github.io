@@ -1678,6 +1678,18 @@ a.open-link {
     color: var(--bg);
   }
 
+  /* Phones: the opened menu has its own, lighter blue, so it stands out from the page behind it. */
+  .site-header.nav-mobile .site-nav {
+    border-bottom-color: var(--accent);
+    background: #17374f;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+  }
+
+  .site-header.nav-mobile .project-menu-list,
+  .site-header.nav-mobile .project-menu-overview {
+    border-color: var(--edge);
+  }
+
   .section {
     padding: 44px 0;
   }
